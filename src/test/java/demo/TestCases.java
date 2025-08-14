@@ -81,8 +81,8 @@ public class TestCases extends ExcelDataProvider{ // Lets us read the data
                 WebElement about = driver.findElement(By.xpath("//a[text()='About']"));
                 wrap.clickElement(about);
 
-                WebElement aboutMessage = driver.findElement(By.xpath("//*[contains(text(), 'mission')]"));
-                String message = aboutMessage.getText();
+                WebElement aboutMessage = driver.findElement(By.xpath("//*[@id=\"content\"]/section/h1"));
+                String message = aboutMessage.getText().trim();
                 System.out.println(message);
                 System.out.println("End Test Case: TEST CASE 01");
         }
